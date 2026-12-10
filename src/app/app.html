@@ -22,7 +22,7 @@
       <b>   Product Descreption:</b> {{selectedProduct()?.description}}
       </p>
       <p>
-        <b>Product Price : </b>{{selectedProduct()?.price}}
+        <b>Product Price : </b>{{selectedProduct()?.price | currency : "INR"}}
       </p>
 
       <div class="btn-group">
